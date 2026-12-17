@@ -106,6 +106,9 @@
       {%- endif -%}
       {%- if entry.year -%}
         {{ ", " }}{{entry.year}}
+      {%- endif -%}
+      {%- if entry.note -%}
+        {{ ". " }}{{ entry.note | escape }}
       {%- endif %}
     </p>
     {%- if entry.award %}
